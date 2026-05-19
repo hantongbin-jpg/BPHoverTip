@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BPHoverTip 独立测试</title>
+<link rel="stylesheet" href="../LinearInputControl/css/LinearInputControl.css">
+<style>
+  body { font-family: "Segoe UI", Arial, sans-serif; padding: 32px; background: #f9f9f9; }
+  .test-row { display: flex; align-items: center; gap: 8px; margin-bottom: 16px; }
+  .test-label { font-size: 14px; font-weight: 600; color: #333; white-space: nowrap; }
+  .info-box { margin-top: 16px; max-width: 640px; padding: 12px 16px; background: #e8f4e8; border: 1px solid #b8d8b8; border-radius: 4px; font-size: 13px; color: #2a6a2a; line-height: 1.6; }
+</style>
+</head>
+<body>
+<h3>BPHoverTip 预览</h3>
+<div class="test-row">
+  <span class="test-label">Invoice Comments</span>
+  <span class="help-icon-wrapper" role="button" tabindex="0" aria-label="帮助提示">
+    <span class="help-icon-text">?</span>
+    <span class="tooltip-text">【你今天开心吗?】</span>
+  </span>
+  <input type="text" class="invoice-comments-input" value="测试数据" placeholder="" style="flex:1;min-width:0;">
+</div>
+<div class="info-box">
+  <strong>✅ 测试说明</strong><br>
+  1. 布局顺序: <strong>Invoice Comments 标签 → ? 图标 → 文本框</strong>。<br>
+  2. 鼠标悬停 <strong>? 图标</strong>，提示文字从图标右侧弹出。<br>
+  3. ? 图标已去掉圆形背景边框，仅显示文字。
+</div>
+</body>
+</html>
